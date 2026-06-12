@@ -1,0 +1,66 @@
+App Name: VibeTask
+Repository: vibetask.github.io
+Owner: uniqht
+Branch: main
+
+Purpose:
+- Build a web-based app for task management and productivity with an emphasis on positive workflow and user vibes.
+
+Target Audience:
+- Individuals and teams who want a simple, engaging task tracker with a friendly interface.
+
+Core Features:
+- Task creation and organization
+- Due dates and reminders
+- Progress tracking / status updates
+- User-friendly dashboard
+
+Technology Stack:
+- Static website / GitHub Pages host
+- HTML, CSS, JavaScript
+- Optional: SASS/SCSS for styles, simple build tooling if needed
+- Optional: JSON data storage or static export for future task data
+
+Technical Specifications:
+- Landing page only for Task 1, with fully responsive layout.
+- Navigation links for Home, Features, Contact.
+- Clean, minimal UI focused on clarity and positive brand aesthetic.
+- Mobile-first design with breakpoints for tablet and desktop.
+- Accessible text sizes, color contrast, and semantic HTML sections.
+- GitHub Pages deployment using the `main` branch or `gh-pages` branch.
+- Link to contact details via email or a simple contact form placeholder.
+
+Phased Roadmap:
+Stage 1 - Landing Page / Idea Validation:
+- Build a static site explaining VibeTask vision.
+- Include Home, Features, Contact sections.
+- Add responsive design and GitHub Pages deployment.
+- Validate concept and gather early feedback.
+
+Stage 2 - Core Task Tracking MVP:
+- Add task creation, editing, and completion tracking.
+- Implement local storage or lightweight backend for persistence.
+- Include status categories, due dates, and priority tags.
+- Improve onboarding and simple interactions.
+
+Stage 3 - Collaboration and Growth:
+- Add team sharing, project boards, and activity views.
+- Add reminders, notifications, and advanced filtering.
+- Add analytics, user settings, and integrations.
+- Polish branding and UX for a usable productivity experience.
+
+Current Status:
+- Repository initialized with README only.
+- App details need to be defined and expanded.
+
+User Requirements:
+- Lightweight task tracking web app using Vibe Coding principles.
+- App evolves over 3 stages, increasing in complexity and capability.
+- Task 1: create a static landing page to explain the idea before development begins.
+- Landing page must include Home, Features, and Contact sections.
+- Responsive design is required.
+- Site will be deployed on GitHub Pages.
+
+Notes:
+- No detailed app description was available in the current workspace beyond these initial requirements.
+- Update this file with product vision, target market, key metrics, business model, and design notes as the app is defined.
